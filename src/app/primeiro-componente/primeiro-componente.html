@@ -1,1 +1,20 @@
 <p> Teste Primeiro componente funcionando!</p>
+
+<!-- Interpolação de variáveis -->
+<p>Olá {{nome}}</p>
+<p>{{'Olá '+ nome}}</p>
+<p>{{`Olá ${nome}`}}</p>
+
+<!-- Interpolação de expressões matemáticas -->
+ <p>{{5 + 5}}</p>
+
+<!-- Interpolação de funções/métodos -->
+<p>{{mensagem()}}</p>
+
+<!-- Interpolação com operador ternário -->
+ <p>{{media >= 7 ? 'Aprovado' : 'Reprivado'}}</p>
+
+<!-- Interpolação com objetos -->
+<p>{{pessoa.nome}}</p>
+<p>{{pessoa.idade}}</p>
+

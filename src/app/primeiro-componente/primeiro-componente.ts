@@ -8,4 +8,17 @@ import { Component } from '@angular/core';
 })
 export class PrimeiroComponente {
 
+  nome: string = "Ednaldo";
+
+  media: number = 8;
+
+  pessoa = {
+    nome: 'Ed',
+    idade: 41
+  }
+  
+  mensagem(): string {
+    return 'Olá Mundo';
+  }
+
 }
